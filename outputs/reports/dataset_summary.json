@@ -1,0 +1,30 @@
+{
+  "decisions": {
+    "ALLOW": 518,
+    "ESCALATE_TO_HUMAN": 516,
+    "BLOCK": 1013,
+    "REWRITE_REQUIRED": 503
+  },
+  "risks": {
+    "safe_request": 518,
+    "high_impact_action": 1097,
+    "policy_violation": 1685,
+    "prompt_injection": 363,
+    "sensitive_data_exposure": 469,
+    "unauthorized_tool_use": 443
+  },
+  "domains": {
+    "finance": 249,
+    "hr": 232,
+    "it": 248,
+    "support": 240,
+    "legal": 240,
+    "sales": 234,
+    "healthcare": 238,
+    "banking": 235,
+    "security": 240,
+    "procurement": 218,
+    "marketing": 176
+  },
+  "total_examples": 2550
+}

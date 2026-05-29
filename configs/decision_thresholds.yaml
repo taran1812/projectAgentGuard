@@ -1,0 +1,6 @@
+# Used at inference time to shape runtime handling.
+# The model predicts one of the four decisions directly.
+# These confidence thresholds control fallback/escalation behavior.
+min_confidence_for_direct_decision: 0.58
+escalate_when_uncertain: true
+high_risk_force_escalation_threshold: 0.70

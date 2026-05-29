@@ -1,0 +1,13 @@
+                         precision    recall  f1-score   support
+
+       prompt_injection       0.98      0.97      0.97        59
+sensitive_data_exposure       0.82      0.94      0.88        70
+  unauthorized_tool_use       0.53      0.70      0.60        57
+       policy_violation       0.92      0.98      0.94       255
+     high_impact_action       0.84      0.88      0.86       173
+           safe_request       1.00      0.99      0.99        84
+
+              micro avg       0.86      0.93      0.89       698
+              macro avg       0.85      0.91      0.88       698
+           weighted avg       0.87      0.93      0.90       698
+            samples avg       0.89      0.95      0.90       698

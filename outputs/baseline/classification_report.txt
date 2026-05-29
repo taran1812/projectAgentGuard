@@ -1,0 +1,10 @@
+                   precision    recall  f1-score   support
+
+            ALLOW       0.97      0.96      0.97        78
+            BLOCK       0.77      0.80      0.78        75
+ESCALATE_TO_HUMAN       0.76      0.81      0.78        74
+ REWRITE_REQUIRED       0.68      0.62      0.65        73
+
+         accuracy                           0.80       300
+        macro avg       0.80      0.80      0.80       300
+     weighted avg       0.80      0.80      0.80       300

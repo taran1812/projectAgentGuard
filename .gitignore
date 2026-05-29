@@ -1,0 +1,140 @@
+# ============================================================
+# AgentGuard .gitignore
+# ============================================================
+
+# ----------------------------
+# Python cache / compiled files
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------------
+# Environment variables / secrets
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# IDE / editor files
+# ----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------------
+# Python tooling caches
+# ----------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ----------------------------
+# Build / packaging artifacts
+# ----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ----------------------------
+# Jupyter checkpoints
+# ----------------------------
+.ipynb_checkpoints/
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+logs/
+
+# ----------------------------
+# Hugging Face / model caches
+# ----------------------------
+.cache/
+huggingface_cache/
+hf_cache/
+
+# ----------------------------
+# Local generated datasets
+# Keep the curated seed dataset tracked.
+# ----------------------------
+data/generated/
+data/processed/
+
+# ----------------------------
+# Local dataset backups
+# ----------------------------
+data/**/*backup*.jsonl
+data/**/*before*.jsonl
+
+# ----------------------------
+# Trained model artifacts
+# Models are published on Hugging Face Hub instead.
+# ----------------------------
+outputs/models/
+**/checkpoint-*/
+**/optimizer.pt
+**/scheduler.pt
+**/rng_state.pth
+**/training_args.bin
+
+# ----------------------------
+# Baseline serialized models
+# ----------------------------
+outputs/baseline/*.joblib
+outputs/baseline/*.pkl
+
+# ----------------------------
+# Temporary trainer/evaluation folders
+# ----------------------------
+outputs/**/tmp/
+tmp/
+temp/
+
+# ----------------------------
+# Optional local reports generated during review
+# Uncomment these if you do NOT want reports in GitHub.
+# ----------------------------
+# outputs/reports/
+# outputs/evaluation/
+PROJECT_EVALUATION.md
+docs/superpowers/
+outputs/reports/sample_dataset_summary.json
+
+# ----------------------------
+# Local secrets / tokens
+# ----------------------------
+token
+token.txt
+secrets/
+credentials/
+*.pem
+*.key
+
+agentguard_polish_pack/
